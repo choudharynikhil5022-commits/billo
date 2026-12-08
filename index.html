@@ -353,13 +353,34 @@
                         </div>
                         </div>
 
-                       
+                        <div class="mobile-drawer-content">
+                            <form class="mobile-drawer-search" action="#">
+                                <input type="search" placeholder="Search Here..." aria-label="Search">
+                                <button type="submit" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                            </form>
+                            <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
+                                <ul>
+                                    <li><details><summary>HOME</summary><div class="mobile-drawer-submenu"><a href="index.html">Home Style 1</a><a href="index.html">Home Style 2</a></div></details></li>
+                                    <li><details><summary>PAGES</summary><div class="mobile-drawer-submenu"><a href="about.html">About</a><a href="#">Services</a><a href="#">Careers</a></div></details></li>
+                                    <li><details><summary>PORTFOLIO</summary><div class="mobile-drawer-submenu"><a href="portfolio-gallary.html">Portfolio Gallery</a><a href="#">Our Team</a></div></details></li>
+                                    <li><details><summary>BLOG</summary><div class="mobile-drawer-submenu"><a href="blogstandard.html">Blog Standard</a><a href="#">Blog Detail</a></div></details></li>
+                                    <li><a class="mobile-drawer-link" href="contact.html">CONTACT</a></li>
+                                </ul>
+                            </nav>
+                            <a class="mobile-drawer-cta" href="contact.html">LET’S TALK</a>
+                            <div class="mobile-drawer-socials" aria-label="Social links">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="X"><span aria-hidden="true">X</span></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
                         <div class="tgmobile__menu-backdrop"></div>
                     </div>
 
                     <!-- Overlay -->
                     <div class="overlay" id="overlay"></div>
-
                 </div>
             </div>
         </div>
@@ -441,7 +462,7 @@
                         <p class="mb-70">Nam libero tempore, cum soluta nobis est
                             eligendi optio cumque nihil impedit</p>
                         <a href="index.html" class="tg-btn-rounded">
-                            <span>Learn <br> More
+                            <span>Read <br> More
                                 <svg width="16" height="17" viewBox="0 0 16 17" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
@@ -449,7 +470,7 @@
                                         fill="currentColor"></path>
                                 </svg>
                             </span>
-                            <i class="fa-regular fa-circle-dot"></i>
+        
                         </a>
                     </div>
                 </div>
@@ -517,8 +538,8 @@
                     <div class="row">
                         <div class="col-lg-5 col-md-6">
                             <div class="tg-seevice-item-title mb-15">
-                                <span class="d-inline-block mr-75">01</span>
-                                <h3>Branding <BR> Design</h3>
+                                <span class="d-inline-block mr-75">02</span>
+                                <h3>Website <BR> Development</h3>
                             </div>
                         </div>
                         <div class="col-lg-5 col-md-6">
@@ -547,8 +568,8 @@
                     <div class="row">
                         <div class="col-lg-5 col-md-6">
                             <div class="tg-seevice-item-title mb-15">
-                                <span class="d-inline-block mr-75">01</span>
-                                <h3>Branding <BR> Design</h3>
+                                <span class="d-inline-block mr-75">03</span>
+                                <h3>Digital <BR> Marketing</h3>
                             </div>
                         </div>
                         <div class="col-lg-5 col-md-6">
@@ -577,8 +598,8 @@
                     <div class="row">
                         <div class="col-lg-5 col-md-6">
                             <div class="tg-seevice-item-title mb-15">
-                                <span class="d-inline-block mr-75">01</span>
-                                <h3>Branding <BR> Design</h3>
+                                <span class="d-inline-block mr-75">04</span>
+                                <h3>Illustration <BR> Modeling</h3>
                             </div>
                         </div>
                         <div class="col-lg-5 col-md-6">
@@ -1185,11 +1206,13 @@
     function openSidebar() {
         sidebar.classList.add("active");
         overlay.classList.add("active");
+        document.body.style.overflow = "hidden";
     }
 
     function closeSidebar() {
         sidebar.classList.remove("active");
         overlay.classList.remove("active");
+        document.body.style.overflow = "";
 
         // Close all submenus
         document.querySelectorAll('.submenu.open').forEach(sub => {
@@ -1296,16 +1319,19 @@ sidebar js
     openMenu.addEventListener("click", () => {
         sidebar.classList.add("active");
         overlay.classList.add("active");
+        document.body.style.overflow = "hidden";
     });
 
     closeMenu.addEventListener("click", () => {
         sidebar.classList.remove("active");
         overlay.classList.remove("active");
+        document.body.style.overflow = "";
     });
 
     overlay.addEventListener("click", () => {
         sidebar.classList.remove("active");
         overlay.classList.remove("active");
+        document.body.style.overflow = "";
     });
 </script> -->
 

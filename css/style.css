@@ -343,12 +343,21 @@ button.talk-btn {
     padding-top: 36px;
 }
 
+section.main-section1 {
+    padding: 50px 0 0 0;
+}
+
+.section-hero-contact {
+    padding-left: 125px;
+    padding-top: 80px;
+}
+
 h2.hero-title {
-    font-size: 7rem;
-    font-weight: 900;
+    font-size: 8.75rem;
+    font-weight: 800;
     line-height: 1;
     padding-left: 5px;
-    padding-top: 80px;
+    color: #000;
 }
 h2.hero-title img {
     margin-left: -30px;
@@ -410,12 +419,13 @@ body {
 .track {
     display: flex;
     width: max-content;
-    animation: marquee 60s linear infinite;
+    animation: marquee 80s linear infinite;
 }
 
 .track span {
-  font-size: 300px;
+  font-size: 310px;
   font-weight: 800;
+  font-family: 'Unbounded';
   color: #cfd17b;
   white-space: nowrap;
   padding-right: 60px;
@@ -430,6 +440,7 @@ body {
     transform: translateX(-50%);
   }
 }
+
 
 /* Overlay image */
 .overlay-img {
@@ -495,6 +506,10 @@ img.about-thumb-img {
     margin-bottom: 15px;
 }
 
+.tg-about-area {
+    margin-top: 50px;
+}
+
 .tg-about-item h4 {
     font-weight: 600;
     font-size: 24px;
@@ -508,6 +523,12 @@ img.about-thumb-img {
 .tg-about-item p {
     font-size: 18px;
     color: #000;
+}
+
+a.tg-btn-rounded:hover {
+    background: #000;
+    border-color: #000;
+    color: #fff;
 }
 
 .tg-btn-rounded {
@@ -848,6 +869,7 @@ a.tg-video-play {
     display: inline-block;
     position: relative;
     line-height: 0.9;
+    color: #000;
 }
 
 .tg-chose-funding h3 span {
@@ -1409,6 +1431,7 @@ body {
 h2.tg-section-title {
     font-weight: 700;
     line-height: 1.1;
+    color: #000;
 }
 
 .tg-team-3-thumb {

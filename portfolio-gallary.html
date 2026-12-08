@@ -156,7 +156,29 @@
                                 honored tradition etting .</h3>
                             <span id="closeMenu">✕</span>
                         </div>
-
+                        <div class="mobile-drawer-content">
+                            <form class="mobile-drawer-search" action="#">
+                                <input type="search" placeholder="Search Here..." aria-label="Search">
+                                <button type="submit" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                            </form>
+                            <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
+                                <ul>
+                                    <li><details><summary>HOME</summary><div class="mobile-drawer-submenu"><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span><span>Home Style 1</span></div></details></li>
+                                    <li><details><summary>PAGES</summary><div class="mobile-drawer-submenu"><a href="about.html">About</a><a href="#">Services</a><a href="#">Services Detail</a><a href="#">Careers</a></div></details></li>
+                                    <li><details><summary>PORTFOLIO</summary><div class="mobile-drawer-submenu"><a href="portfolio-gallary.html">portfolio-gallery</a><a href="#">Our Team</a><a href="#">Careers</a></div></details></li>
+                                    <li><details><summary>BLOG</summary><div class="mobile-drawer-submenu"><a href="blogstandard.html">Blog Standard</a><a href="#">blog detail</a><a href="#">other</a></div></details></li>
+                                    <li><a class="mobile-drawer-link" href="contact.html">CONTACT</a></li>
+                                </ul>
+                            </nav>
+                            <a class="mobile-drawer-cta" href="contact.html">LET’S TALK</a>
+                            <div class="mobile-drawer-socials" aria-label="Social links">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="X"><span aria-hidden="true">X</span></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Overlay -->
@@ -531,15 +553,18 @@
     openMenu.addEventListener("click", () => {
         sidebar.classList.add("active");
         overlay.classList.add("active");
+        document.body.style.overflow = "hidden";
     });
 
     closeMenu.addEventListener("click", () => {
         sidebar.classList.remove("active");
         overlay.classList.remove("active");
+        document.body.style.overflow = "";
     });
 
     overlay.addEventListener("click", () => {
         sidebar.classList.remove("active");
         overlay.classList.remove("active");
+        document.body.style.overflow = "";
     });
 </script>
